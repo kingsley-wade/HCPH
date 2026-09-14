@@ -1,0 +1,14 @@
+mode: mode_b_production
+experiment: e1_canonical_tightness
+q: 4
+k: 2
+m: [8, 10, 12, 16, 24, 32, 48, 64]
+seeds: [0]
+solver:
+  backend: gurobi
+  time_limit_s: 600
+  mip_gap: 0.0
+  threads: 1
+  random_seed: 0
+output_root: results
+profile_name: production

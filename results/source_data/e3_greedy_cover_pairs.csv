@@ -1,0 +1,13 @@
+baseline,best,ci95_half_width,ci95_high,ci95_low,ci_method,losses,m,mean,median,n,q,std,ties,variant,weight_mode,wins,worst
+LCCM-full,0.33333333333333326,0.08062675663544228,0.09729342330210894,-0.06396008996877561,student_t_0.975_over_paired_seed_differences,5,16,0.016666666666666663,0.0,20,4,0.1722740914156839,7,LCCM-greedy-cover,hashed,8,-0.33333333333333337
+LCCM-full,0.33333333333333326,0.08062675663544228,0.09729342330210894,-0.06396008996877561,student_t_0.975_over_paired_seed_differences,5,16,0.016666666666666663,0.0,20,4,0.1722740914156839,7,LCCM-greedy-cover,unit,8,-0.33333333333333337
+LCCM-full,0.3333333333333333,0.08791790167032237,0.10041790167032237,-0.07541790167032238,student_t_0.975_over_paired_seed_differences,8,32,0.012500000000000002,0.0,20,4,0.18785298158415922,4,LCCM-greedy-cover,hashed,8,-0.33333333333333326
+LCCM-full,0.3333333333333333,0.08791790167032237,0.10041790167032237,-0.07541790167032238,student_t_0.975_over_paired_seed_differences,8,32,0.012500000000000002,0.0,20,4,0.18785298158415922,4,LCCM-greedy-cover,unit,8,-0.33333333333333326
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,16,0.0,0.0,20,6,0.0,20,LCCM-greedy-cover,hashed,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,16,0.0,0.0,20,6,0.0,20,LCCM-greedy-cover,unit,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,32,0.0,0.0,20,6,0.0,20,LCCM-greedy-cover,hashed,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,32,0.0,0.0,20,6,0.0,20,LCCM-greedy-cover,unit,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,16,0.0,0.0,20,8,0.0,20,LCCM-greedy-cover,hashed,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,16,0.0,0.0,20,8,0.0,20,LCCM-greedy-cover,unit,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,32,0.0,0.0,20,8,0.0,20,LCCM-greedy-cover,hashed,0,0.0
+LCCM-full,0.0,0.0,0.0,0.0,student_t_0.975_over_paired_seed_differences,0,32,0.0,0.0,20,8,0.0,20,LCCM-greedy-cover,unit,0,0.0

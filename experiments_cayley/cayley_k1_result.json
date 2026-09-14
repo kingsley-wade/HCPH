@@ -1,0 +1,154 @@
+{
+  "k": 1,
+  "m": 2,
+  "num_vertices": 24,
+  "num_edges": 48,
+  "best_L": 20,
+  "certified": true,
+  "best_bound": 20.0,
+  "gap": 0.0,
+  "runtime_s": 0.19649040000513196,
+  "bb_nodes": 17,
+  "theoretical_bound": 20,
+  "satisfies_theorem": true,
+  "cycle": [
+    {
+      "u": 0,
+      "v": 0,
+      "i": 0
+    },
+    {
+      "u": 0,
+      "v": 0,
+      "i": 2
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "i": 5
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "i": 1
+    },
+    {
+      "u": 1,
+      "v": 0,
+      "i": 4
+    },
+    {
+      "u": 1,
+      "v": 0,
+      "i": 0
+    },
+    {
+      "u": 0,
+      "v": 0,
+      "i": 3
+    },
+    {
+      "u": 0,
+      "v": 0,
+      "i": 5
+    },
+    {
+      "u": 0,
+      "v": 0,
+      "i": 1
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "i": 4
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "i": 0
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "i": 2
+    },
+    {
+      "u": 1,
+      "v": 0,
+      "i": 5
+    },
+    {
+      "u": 1,
+      "v": 0,
+      "i": 1
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "i": 4
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "i": 0
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "i": 3
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "i": 5
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "i": 1
+    },
+    {
+      "u": 0,
+      "v": 0,
+      "i": 4
+    }
+  ],
+  "cycle_length": 20,
+  "incumbent_source": "solver",
+  "constructive_cycle_length": 20,
+  "minimum_cycle_length_constraint": 20,
+  "status": "optimal",
+  "status_string": "optimal",
+  "backend": "scipy-highs",
+  "backend_version": "scipy-1.17.1",
+  "root": {
+    "u": 0,
+    "v": 0,
+    "i": 0
+  },
+  "model_stats": {
+    "variable_count": 120,
+    "binary_variable_count": 72,
+    "constraint_count": 218,
+    "vertex_variable_count": 24,
+    "edge_variable_count": 48,
+    "flow_variable_count": 48
+  },
+  "graph_validation": {
+    "vertex_count": true,
+    "edge_count": true,
+    "out_degree": true,
+    "in_degree": true,
+    "no_parallel_edges": true,
+    "lambda_order": true,
+    "strongly_connected": true,
+    "vertex_transitive": true
+  },
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "started_at": "2026-09-02T14:22:59.028785+00:00",
+  "finished_at": "2026-09-02T14:22:59.244221+00:00",
+  "requested_time_limit_s": 600,
+  "requested_threads": 1,
+  "requested_backend": "auto",
+  "result_file": "cayley_k1_result.json"
+}

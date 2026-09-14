@@ -1,0 +1,29 @@
+mode: mode_b_production
+experiment: e4_perturbation
+q: 16
+k: 2
+m: [16, 17, 31, 32]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+solver:
+  backend: highs
+  time_limit_s: 600
+  mip_gap: 0.0
+  threads: 1
+output_root: results/e4_paper
+data_version: generated-v1
+profile_name: e4-paper-reduced-10-seed
+experiment_options:
+  method: LCCM-full
+  method_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  deletion:
+    q_values: [4]
+    m_values: [16, 32]
+    probabilities: [0.0, 0.01, 0.02, 0.05, 0.10, 0.20]
+  blacklist:
+    q: 16
+    m_values: [17, 31]
+    sizes: [0, 1, 2, 4]
+  budget:
+    max_moves: 250
+    max_attempts: 20
+    max_candidates_per_round: 4000

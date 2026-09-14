@@ -1,0 +1,16 @@
+mode: mode_b_production
+experiment: e2_solver_comparison
+q: 4
+k: 2
+m: [4, 8, 12, 16, 24, 32, 48, 64]
+seeds: [0]
+solver:
+  backend: gurobi
+  time_limit_s: 600
+  mip_gap: 0.0
+  threads: 1
+  presolve: true
+  random_seed: 0
+output_root: results/e2_production_serial
+data_version: none
+profile_name: e2-production-paired-cut-free

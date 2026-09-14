@@ -1,0 +1,30 @@
+condition_id,count,diagnostic_category,diagnostic_category_label,m,perturbation_kind
+b0,10,no_observed_structural_failure,no observed failure,17,phase_channel_blacklist
+b1,10,local_hall_deficiency,local shortage,17,phase_channel_blacklist
+b2,10,local_hall_deficiency,local shortage,17,phase_channel_blacklist
+b4,10,local_hall_deficiency,local shortage,17,phase_channel_blacklist
+b0,10,no_observed_structural_failure,no observed failure,31,phase_channel_blacklist
+b1,10,local_hall_deficiency,local shortage,31,phase_channel_blacklist
+b2,10,local_hall_deficiency,local shortage,31,phase_channel_blacklist
+b4,10,local_hall_deficiency,local shortage,31,phase_channel_blacklist
+p0,10,no_observed_structural_failure,no observed failure,16,random_transition_deletion
+p0.01,8,no_observed_structural_failure,no observed failure,16,random_transition_deletion
+p0.01,2,observed_cover_fragmentation,observed cover fragmentation,16,random_transition_deletion
+p0.02,1,local_hall_deficiency,local shortage,16,random_transition_deletion
+p0.02,8,no_observed_structural_failure,no observed failure,16,random_transition_deletion
+p0.02,1,observed_cover_fragmentation,observed cover fragmentation,16,random_transition_deletion
+p0.05,9,local_hall_deficiency,local shortage,16,random_transition_deletion
+p0.05,1,observed_cover_fragmentation,observed cover fragmentation,16,random_transition_deletion
+p0.1,10,local_hall_deficiency,local shortage,16,random_transition_deletion
+p0.2,10,local_hall_deficiency,local shortage,16,random_transition_deletion
+p0,10,no_observed_structural_failure,no observed failure,32,random_transition_deletion
+p0.01,1,local_hall_deficiency,local shortage,32,random_transition_deletion
+p0.01,6,no_observed_structural_failure,no observed failure,32,random_transition_deletion
+p0.01,3,observed_cover_fragmentation,observed cover fragmentation,32,random_transition_deletion
+p0.02,5,local_hall_deficiency,local shortage,32,random_transition_deletion
+p0.02,4,no_observed_structural_failure,no observed failure,32,random_transition_deletion
+p0.02,1,observed_cover_fragmentation,observed cover fragmentation,32,random_transition_deletion
+p0.05,9,local_hall_deficiency,local shortage,32,random_transition_deletion
+p0.05,1,no_observed_structural_failure,no observed failure,32,random_transition_deletion
+p0.1,10,local_hall_deficiency,local shortage,32,random_transition_deletion
+p0.2,10,local_hall_deficiency,local shortage,32,random_transition_deletion

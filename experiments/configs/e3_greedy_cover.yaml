@@ -1,0 +1,28 @@
+mode: mode_b_production
+experiment: e3_lccm_scaling
+q: 4
+k: 2
+m: [16, 32]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+solver:
+  backend: highs
+  time_limit_s: 600
+  mip_gap: 0.0
+  threads: 1
+output_root: results/e3_greedy_cover_20260908
+data_version: generated-v1
+profile_name: e3-greedy-initialization-paired-20-seed-v1
+experiment_options:
+  q_values: [4, 6, 8]
+  weight_modes: [unit, hashed]
+  methods: [LCCM-full, LCCM-greedy-cover]
+  store_cycle: false
+  record_incumbent_trace: true
+  incumbent_trace_version: incumbent-trace-v1
+  budget:
+    max_steps: null
+    max_starts: 32
+    time_limit_s: 60
+    max_moves: 250
+    max_attempts: 20
+    max_candidates_per_round: 4000

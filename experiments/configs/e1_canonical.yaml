@@ -1,0 +1,15 @@
+mode: mode_b_pilot
+experiment: e1_canonical_tightness
+q: 4
+k: 2
+m: [2, 3, 4, 5, 6]
+seeds: [0]
+solver:
+  backend: gurobi
+  time_limit_s: 600
+  mip_gap: 0.0
+  threads: 1
+  random_seed: 0
+output_root: results
+data_version: none
+profile_name: e1-pilot-cut-free
